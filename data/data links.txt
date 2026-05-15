@@ -1,0 +1,3 @@
+1. eeg-seizure_train.npz : https://www.kaggle.com/datasets/adibadea/chbmitseizuredataset?select=eeg-seizure_train.npz
+2. Epileptic Seizure Recognition.csv:https://www.kaggle.com/datasets/harunshimanto/epileptic-seizure-recognition?resource=download
+3. BEED (Bangalore EEG Epilepsy Dataset): https://archive.ics.uci.edu/dataset/1134/beed:+bangalore+eeg+epilepsy+dataset
